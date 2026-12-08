@@ -3,7 +3,7 @@
 Public downloads only. Source code is private.
 
 ## Singing Bowls (Android)
-Latest version: https://github.com/coitodragon/coitodragon-apps/releases/latest/download/Bowls.apk
+Latest version: https://github.com/coitodragon/coitodragon-apps/releases/download/bowls/Bowls.apk
 
 Open the link on the phone, open the downloaded file and tap Install.
 After that the app updates itself.
